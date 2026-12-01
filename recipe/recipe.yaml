@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dtool_s3
-  version: "0.15.0"
+  version: "0.15.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/dtool-s3/${{ name }}-${{ version }}.tar.gz
-  sha256: 38b8892c9cb28e79911bb49ef0815cf29ce70bdec8ba8cae45859317bd989484
+  sha256: b0cdfd5016640ad9d52adc741bc5008bd1a954e016643ece9ca6541f5358134e
 
 build:
   number: 0
